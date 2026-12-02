@@ -1,10 +1,11 @@
 torch
 torchvision
 ultralytics
-transformers
-sentencepiece
-protobuf
+easyocr
 huggingface_hub
 opencv-python
 pandas
-pillow
+Pillow
+streamlit
+plotly
+mysql-connector-python

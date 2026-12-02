@@ -1,13 +1,87 @@
-venv/
+
+# Python
 __pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
 .ipynb_checkpoints/
-archive/
-newdata/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Model weights and caches
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.h5
+*.keras
+weights/.cache/
+
+# Generated outputs
+outputs/
 runs/
 crops/
-videos/
-*.mp4
-*.db
-*.pt
-trocr_plate/
 *.csv
+*.mp4
+*.avi
+*.mov
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary and experimental files
+scratch_*.py
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and demo media
+test_images/
+test_videos/
+videos/
+*.mkv
+*.mpeg
+*.mpg
+
+# Legacy TrOCR model files
+weights/trocr_plate/
+
+# Local diagnostic and experimental scripts
+compare_crop_sharpness.py
+extract_frames.py
+inspect_crops.py
+test_batch_insert.py
+test_db_connection.py
+test_detection.py
+test_easyocr.py
+test_image_ocr.py
+anpr_trocr_backup.py
+
+# Local model downloads and metadata
+weights/
+
+# Existing project data directories
+archive/
+newdata/
